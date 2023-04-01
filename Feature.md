@@ -1,20 +1,16 @@
-
-# Features:
-
-## **clip**
+## **`clip`**
 
 `clip` contains the following function:
 
-### **.clip**
+### *`.clip`*
 Puts a string into the user's clipboard Notice: currently only the win32 platform is supported for this.
 
 **Possible Arguments:**
 
-- **`content`** The String that should be put in the users clipboard. _This string cannot be empty or only contain whitespace/spaces_ 
-    - Type: `str`
-- `no_os_error` Tells the function to not raise a `OSError` when the operating system is not`win32` 
-    - Type: `bool` 
-    - Default: `False`
+|Argument|Description|Type|Default|
+|--| ---------------------------------------------------------------------------|--|--|
+|**`content`** | The String that should be put in the users clipboard. _This string cannot be empty or only contain whitespace/spaces_| `str` | |
+|`no_os_error`|Tells the function to not raise a `OSError` when the operating system is not `win32`| `bool` |`False`|
 
 **Use**:
 ```python
@@ -33,8 +29,8 @@ clip.clip(content="Hi! :D", no_os_error=True)
 
 `pathdialog` contains the following functions:
 
-### **.open_file**
+### *`.open_file`*
 
-### **.save_file**
+### *`.save_file`*
 
-### **.open_dir**
+### *`.open_dir`*
