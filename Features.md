@@ -3,7 +3,7 @@
 `clip` contains the following function:
 
 ### *`.clip`*
-Puts a string into the user's clipboard Notice: currently only the win32 platform is supported for this.
+Puts a string into the user's clipboard Notice: currently only the win32 platform is supported for this. <
 
 **Possible Arguments:**
 
@@ -13,7 +13,7 @@ Puts a string into the user's clipboard Notice: currently only the win32 platfor
 |`no_os_error`|Tells the function to not raise a `OSError` when the operating system is not `win32`| `bool` |`False`|
 
 **Use**:
-```python
+```shell
 from einfach import clip
     
 clip.clip(content="Hello World") 
